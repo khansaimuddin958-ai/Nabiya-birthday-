@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#240d1b">
+<title>For Nabiya ❤️</title>
+<style>
+:root{--bg:#180b16;--wine:#3b142b;--rose:#f4a6bd;--gold:#f6d9a8;--cream:#fff4ed}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#59213d 0%,#241020 42%,#100811 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;min-height:100vh;overflow-x:hidden}
+#stars,.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff1d9;opacity:.6;animation:twinkle 3s infinite ease-in-out}
+@keyframes twinkle{50%{opacity:.15;transform:scale(.5)}}
+.heart{position:absolute;bottom:-30px;color:#f4a6bd;opacity:0;animation:float 9s linear infinite}
+@keyframes float{0%{transform:translateY(0) rotate(0);opacity:0}12%{opacity:.55}90%{opacity:.25}100%{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+main{position:relative;z-index:1;width:min(920px,92%);margin:auto;padding:28px 0 70px}
+.hero{min-height:90vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:48px 18px}
+.eyebrow{letter-spacing:.32em;text-transform:uppercase;font:11px Arial,sans-serif;color:var(--gold)}
+h1{font-size:clamp(3rem,10vw,6.6rem);line-height:.98;margin:22px 0 14px;color:#ffe8e7;font-weight:400;text-shadow:0 0 35px #f4a6bd55}
+h1 span{display:block;font-style:italic;color:var(--rose);font-size:.58em;margin-top:15px}
+.subtitle{font-size:clamp(1rem,3vw,1.25rem);line-height:1.8;color:#f7dfe4;max-width:560px}
+button{border:1px solid #f3c6ce;background:linear-gradient(135deg,#f5b6c8,#d8799c);color:#321326;border-radius:999px;padding:15px 28px;font-weight:bold;letter-spacing:.04em;font-size:14px;cursor:pointer;box-shadow:0 8px 30px #e78cab35;transition:transform .2s,box-shadow .2s}
+button:hover{transform:translateY(-3px);box-shadow:0 12px 35px #e78cab60}
+.scroll{margin-top:44px;color:#d8a9b8;font:11px Arial,sans-serif;letter-spacing:.2em}
+section{margin:28px auto;padding:clamp(24px,5vw,48px);border:1px solid #f1c6d022;border-radius:24px;background:linear-gradient(145deg,#ffffff0c,#ffffff04);backdrop-filter:blur(8px);box-shadow:0 20px 70px #0003}
+.section-label{text-transform:uppercase;letter-spacing:.25em;color:var(--gold);font:10px Arial,sans-serif;text-align:center}
+h2{text-align:center;font-weight:400;font-size:clamp(1.8rem,5vw,2.8rem);margin:15px 0 25px;color:#ffe6e8}
+p{line-height:1.9;color:#f4dfe5;font-size:1.06rem}
+.center{text-align:center}
+.hidden{display:none}
+.letter{max-width:680px;margin:0 auto}
+.salutation{font-size:1.65rem;font-style:italic;color:var(--rose);margin-bottom:22px}
+.signature{font-size:1.5rem;font-style:italic;color:var(--gold);text-align:right;margin-top:30px}
+.reasons{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-top:28px}
+.reason{padding:20px 16px;border:1px solid #f4b8c833;border-radius:17px;text-align:center;background:#ffffff08;color:#f8e2e8;line-height:1.6}
+.reason b{display:block;color:var(--gold);font-size:1.1rem;font-weight:400;margin-bottom:7px}
+.big-heart{font-size:3.2rem;color:var(--rose);text-align:center;filter:drop-shadow(0 0 18px #f4a6bd66);margin:10px}
+footer{text-align:center;padding:32px 10px 0;color:#bd8c9e;font-size:.9rem;line-height:1.8}
+#surprise{border-color:#f5d5a855}
+.confetti{position:fixed;top:-12px;width:8px;height:13px;z-index:5;pointer-events:none;animation:fall 3.5s linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+@media(max-width:520px){main{width:94%}.hero{min-height:86vh}section{border-radius:19px}.subtitle{line-height:1.7}}
+.game-score{text-align:center;color:var(--gold);font:12px Arial,sans-serif;letter-spacing:.12em;margin:24px 0 18px}
+.game-hearts{display:flex;justify-content:center;gap:clamp(8px,3vw,20px);flex-wrap:wrap;margin:20px auto 24px}
+.game-heart{width:clamp(48px,13vw,68px);height:clamp(48px,13vw,68px);padding:0;border:1px solid #f4a6bd66;background:#ffffff0b;color:#f4a6bd;font-size:clamp(1.7rem,6vw,2.4rem);box-shadow:none;transition:transform .2s,background .2s,color .2s}
+.game-heart:hover{transform:translateY(-4px) scale(1.06)}
+.game-heart.collected{background:#f4a6bd22;color:#f6d9a8;border-color:#f6d9a8;transform:scale(.94);cursor:default;box-shadow:0 0 20px #f4a6bd22}
+.game-heart:disabled{opacity:1}
+.restart-btn{margin-top:12px}
+</style>
+</head>
+<body>
+<div id="stars"></div><div class="hearts" id="hearts"></div>
+<main>
+<header class="hero">
+<div class="eyebrow">A little surprise, made with love</div>
+<h1>Happy Birthday<span>Nabiya ❤️</span></h1>
+<p class="subtitle">Aaj ka din sirf tumhara hai — so here's a tiny corner of the internet, made just to remind you how special you are.</p>
+<button onclick="openSurprise()">Open your surprise ✨</button>
+<div class="scroll">SCROLL A LITTLE · THERE'S MORE BELOW</div>
+</header>
+<section id="welcome">
+<div class="section-label">A note for you</div><h2>Today is all about you</h2>
+<p class="center">Nabiya, I hope your day is filled with the kind of happiness that stays long after the candles are blown out. May this new year of your life bring you peace, beautiful opportunities, endless reasons to smile, and everything your heart quietly wishes for.</p>
+<div class="big-heart">♡</div>
+<p class="center">Tumhari smile hamesha aise hi bani rahe. You deserve kindness, comfort, success, and all the little beautiful things life has to offer.</p>
+</section>
+<section>
+<div class="section-label">A few little reminders</div><h2>Things I hope you never forget</h2>
+<div class="reasons">
+<div class="reason"><b>You're special</b>Your presence can make an ordinary day feel a little brighter.</div>
+<div class="reason"><b>You're capable</b>May you always believe in yourself and everything you can become.</div>
+<div class="reason"><b>You deserve joy</b>Not just today — on the quiet, ordinary days too.</div>
+</div></section>
+<section id="loveGame">
+<div class="section-label">A tiny game, just for you</div><h2>Catch the little hearts 💗</h2>
+<p class="center">Tap the hearts one by one and collect all 5. A tiny surprise is waiting at the end!</p>
+<div class="game-score" aria-live="polite"><span id="heartCount">0</span> / 5 hearts collected</div>
+<div class="game-hearts" id="gameHearts">
+<button class="game-heart" aria-label="Collect heart">♡</button><button class="game-heart" aria-label="Collect heart">♡</button><button class="game-heart" aria-label="Collect heart">♡</button><button class="game-heart" aria-label="Collect heart">♡</button><button class="game-heart" aria-label="Collect heart">♡</button>
+</div>
+<p class="center hidden" id="gameWin">You collected them all! Here's one more heart for you: <span style="color:#f4a6bd;font-size:1.8rem">♥</span><br><strong style="color:#f6d9a8;font-weight:400">Nabiya, may your life always be full of love and happiness. ❤️</strong></p>
+<div class="center"><button class="restart-btn hidden" id="restartGame" onclick="resetGame()">Play again ↻</button></div>
+</section>
+<section id="letter">
+<div class="section-label">A little something from the heart</div><h2>One letter, just for you</h2>
+<div class="center"><button onclick="revealLetter()" id="letterBtn">Read your letter 💌</button></div>
+<div class="letter hidden" id="letterText">
+<p class="salutation">Dear Nabiya, Love of My Life,</p><p>Happy Birthday! ❤️</p>
+<p>I hope you know how important you are and how much happiness your existence brings. You are not just another person I know; you are someone genuinely special, someone whose happiness matters to me.</p>
+<p>Maybe words will never be enough to explain how much I wish good things for you. I hope you keep growing, keep achieving your dreams, and never lose the beautiful little things that make you who you are.</p>
+<p>Life may not always be perfect, but I hope it gives you countless reasons to smile. Jab bhi tum apne aane wale kal ke baare mein socho, I hope you feel excited, confident, and proud of yourself. You deserve a future full of happiness.</p>
+<p>Thank you for being you. Aaj bas itni si wish hai: may your heart feel loved, your mind feel peaceful, and your days feel beautiful.</p>
+<p class="signature">With lots of love,<br>Someone who wishes the best for you ❤️</p>
+</div></section>
+<section id="surprise">
+<div class="section-label">The final little surprise</div><h2>Make a birthday wish ✨</h2>
+<p class="center">Close your eyes for a moment, make a wish, and imagine all the good things finding their way to you.</p>
+<div class="center"><button onclick="celebrate()">Send a little birthday magic 🎉</button></div>
+<p class="center hidden" id="finalMessage" style="font-size:1.25rem;color:#ffd9e3;margin-top:24px">May this year be gentle with you, generous to you, and full of moments worth remembering. Happy Birthday, Nabiya! ❤️</p>
+<div class="big-heart">♡</div>
+</section>
+<footer>Made especially for Nabiya · With love, wishes & a little bit of magic ✨</footer>
+</main>
+<script>
+const stars=document.getElementById('stars');
+for(let i=0;i<75;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*4+'s';stars.appendChild(s)}
+const hearts=document.getElementById('hearts');
+for(let i=0;i<18;i++){let h=document.createElement('span');h.className='heart';h.textContent=['♡','♥','✧'][i%3];h.style.left=Math.random()*100+'%';h.style.fontSize=(14+Math.random()*20)+'px';h.style.animationDelay=(Math.random()*9)+'s';h.style.animationDuration=(7+Math.random()*6)+'s';hearts.appendChild(h)}
+function openSurprise(){document.getElementById('welcome').scrollIntoView({behavior:'smooth'});celebrateBits(28)}
+function revealLetter(){let t=document.getElementById('letterText');t.classList.remove('hidden');document.getElementById('letterBtn').textContent='Your letter is open ❤️';document.getElementById('letterBtn').disabled=true;t.scrollIntoView({behavior:'smooth',block:'center'});celebrateBits(18)}
+function celebrate(){document.getElementById('finalMessage').classList.remove('hidden');celebrateBits(100)}
+function celebrateBits(n){for(let i=0;i<n;i++){let c=document.createElement('i');c.className='confetti';c.style.left=Math.random()*100+'vw';c.style.background=['#f4a6bd','#f6d9a8','#fff1e8','#d98aa8'][i%4];c.style.animationDelay=Math.random()*.8+'s';c.style.transform='rotate('+Math.random()*360+'deg)';document.body.appendChild(c);setTimeout(()=>c.remove(),4500)}}
+let collectedHearts=0;
+document.querySelectorAll('.game-heart').forEach(btn=>{btn.addEventListener('click',()=>{if(btn.disabled)return;btn.disabled=true;btn.classList.add('collected');btn.textContent='♥';collectedHearts++;document.getElementById('heartCount').textContent=collectedHearts;celebrateBits(5);if(collectedHearts===5){document.getElementById('gameWin').classList.remove('hidden');document.getElementById('restartGame').classList.remove('hidden')}})});
+function resetGame(){collectedHearts=0;document.getElementById('heartCount').textContent='0';document.getElementById('gameWin').classList.add('hidden');document.getElementById('restartGame').classList.add('hidden');document.querySelectorAll('.game-heart').forEach(btn=>{btn.disabled=false;btn.classList.remove('collected');btn.textContent='♡'})}
+</script>
+</body>
+</html>
